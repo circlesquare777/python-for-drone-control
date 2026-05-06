@@ -1,0 +1,18 @@
+# Python for Drone Control — pinned dependencies
+# See Appendix C of the book for discussion.
+
+# Core drone stack
+mavsdk==2.6.0
+
+# Computer vision (Parts V and VII)
+opencv-python==4.10.0.84
+ultralytics==8.3.0
+
+# Math / array
+numpy==1.26.4
+pillow==10.4.0
+
+# Optional: included as transitive deps of ultralytics, but pinned
+# here for reproducibility
+torch>=2.4.0
+torchvision>=0.19.0
